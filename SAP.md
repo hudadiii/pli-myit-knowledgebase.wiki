@@ -26,8 +26,13 @@
 
 **Method 1 Resolution:**
 * Remote to user's laptop.
-* Change the Theme Settings of the SAP via SAP GUI Configuration to SAP Signature Theme
-* User able to click on the required buttons.
+* In the _**Search Menu**_, navigate for _**SAP GUI Configuration**_ and launch it.
+<img width="592" height="263" alt="image" src="https://github.com/user-attachments/assets/790cdd29-254a-4073-9889-5b85bb11e30c" />
+
+* Once launched, in the _**Visual Design**_, click on _**Theme Settings**_ > **Select Theme** to _**SAP Signature Theme**_ or as preferred> Click _**Apply**_.
+<img width="666" height="508" alt="image" src="https://github.com/user-attachments/assets/fb27fe5f-d21d-4830-952d-176d970fd9fc" />
+
+* Else, perform _**Method 2**_ as below.
 
 **Method 2 Resolution:**
 * Re-install the SLC into user's laptop remotely as per 
