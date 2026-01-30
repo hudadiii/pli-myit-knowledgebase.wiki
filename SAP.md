@@ -1,4 +1,4 @@
-### SAP: Unable to print 1 sided
+# SAP: Unable to print 1 sided
 **Issue:** Upon printing via SAP, user tries to print 4 pages, but it printed as 2 pages.
 
 **myREQUEST Reference:** ``https://myrequest.pli-petronas.com/Analyst/Forms/Open/672ff0c5-1863-4bed-13b6-f5322ab3d3b8?viewId=92833356-c08c-30de-ff80-9e177edfc9be
@@ -16,7 +16,7 @@
 
 **Note:** Redo the process if persisted. Sometimes multiple action is required.
 
-### SAP: Unable to click button on top of SAP application
+# SAP: Unable to click button on top of SAP application
 
 **Issue:** Unable to click menu button on top of SAP application
 
