@@ -5,7 +5,7 @@
 
 **Resolution:** 
 * Remote to user's device.
-* Advised user to print.
+* Advise user to print.
 * In the **SAP Printing Setting**, change the properties from **Flip Long Edge** to **1 Sided Print** for multiple times.
 <img width="348" height="421" alt="image" src="https://github.com/user-attachments/assets/18320220-842b-4785-a63d-6fd3c1fe254d" />
 
